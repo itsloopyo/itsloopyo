@@ -198,4 +198,4 @@ Everything here is free, and every mod is open source.
 
 If you'd like to support the work, [Patreon](https://www.patreon.com/itsloopyo) backers help fund new mods, fixes and whatever I build next. Backers also get one-click install and updates for Beta mods in [Lopari](https://lopari.app), plus access to [Lab](https://lab.decoupled.cam) and other tooling I build.
 
-Want to suggest a game, report a bug, or just hang out? Join the [Discord](https://discord.gg/dxyZdyFNT9).
+Want to suggest a game, report a bug, or just hang out? Join the [Discord](https://discord.gg/8H97rteh3b).
